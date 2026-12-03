@@ -6,6 +6,14 @@
         <description>Andraia updates</description>
         <language>en</language>
         <item>
+            <title>Andraia 0.3.129-nightly.689</title>
+            <sparkle:version>689</sparkle:version>
+            <sparkle:shortVersionString>0.3.129-nightly.689</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <pubDate>Thu, 03 Dec 2026 03:03:53 +0000</pubDate>
+            <enclosure url="https://github.com/funtime-design/andraia-updates/releases/download/nightly-689/Andraia-0.3.129-nightly.689.dmg" sparkle:edSignature="+j+g9T1RR81bVtiANLssQjn6O4xMlIzmkYWo3NJvQIGO/eKjopGe3z5UJ41DG7rWXun9qC9j8KJdAjy3RjAaDQ==" length="147432512" type="application/octet-stream" />
+        </item>
+        <item>
             <title>Andraia 0.3.128-nightly.685</title>
             <sparkle:version>685</sparkle:version>
             <sparkle:shortVersionString>0.3.128-nightly.685</sparkle:shortVersionString>
