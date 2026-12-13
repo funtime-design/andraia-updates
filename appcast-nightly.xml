@@ -14,6 +14,14 @@
             <enclosure url="https://github.com/funtime-design/andraia-updates/releases/download/nightly-718/Andraia-0.3.133-nightly.718.dmg" sparkle:edSignature="CmPKfGI/RYrJu9xq95CgI/CPoOgvEI11sMGDgBhvLPMP5W6rupYDmLlSH90CjCKd6871y5QYmSRvl4qwX/87Ag==" length="147082933" type="application/octet-stream" />
         </item>
         <item>
+            <title>Andraia 0.3.133</title>
+            <sparkle:version>718</sparkle:version>
+            <sparkle:shortVersionString>0.3.133</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <pubDate>Sun, 13 Dec 2026 01:01:20 +0000</pubDate>
+            <enclosure url="https://github.com/funtime-design/andraia-updates/releases/download/v0.3.133/Andraia-0.3.133.dmg" sparkle:edSignature="QtKqZf4D00+zPZdqBlWZaSZ415xiV7osS6dFRLIeNMkR67DCWRJIzKS5QjoV1pk+F5W8uZcTiflzHRnqIeX+AA==" length="147085956" type="application/octet-stream" />
+        </item>
+        <item>
             <title>Andraia 0.3.132</title>
             <sparkle:version>715</sparkle:version>
             <sparkle:shortVersionString>0.3.132</sparkle:shortVersionString>
